@@ -1,14 +1,31 @@
-def circle(cx: float, cy: float, radius: float, fill: str) -> str:
+def circle(
+    cx: float,
+    cy: float,
+    radius: float,
+    fill: str,
+    stroke: str = "none",
+    stroke_width: float = 0,
+    opacity: float = 1,
+) -> str:
     """Return an SVG circle element."""
-    return f'<circle cx="{cx}" cy="{cy}" r="{radius}" fill="{fill}"/>'
+    return (
+        f'<circle cx="{cx}" cy="{cy}" r="{radius}" fill="{fill}" '
+        f'stroke="{stroke}" stroke-width="{stroke_width}" opacity="{opacity}"/>'
+    )
 
 
-def path(d: str, fill: str, stroke: str = "none", stroke_width: float = 0) -> str:
+def path(
+    d: str,
+    fill: str,
+    stroke: str = "none",
+    stroke_width: float = 0,
+    opacity: float = 1,
+) -> str:
     """Return an SVG path element."""
     return (
         f'<path d="{d}" fill="{fill}" '
-        f'stroke="{stroke}" stroke-width="{stroke_width}" '
-        'stroke-linejoin="round"/>'
+        f'stroke="{stroke}" stroke-width="{stroke_width}" opacity="{opacity}" '
+        'stroke-linejoin="round" stroke-linecap="round"/>'
     )
 
 
