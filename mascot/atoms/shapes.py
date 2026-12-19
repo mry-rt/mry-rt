@@ -37,3 +37,9 @@ def ellipse(cx: float, cy: float, rx: float, ry: float, fill: str, opacity: floa
 def polygon(points: str, fill: str) -> str:
     """Return an SVG polygon element."""
     return f'<polygon points="{points}" fill="{fill}"/>'
+
+
+def group(content: str, transform: str = "") -> str:
+    """Return an SVG group that wraps other elements."""
+    transform_attr = f' transform="{transform}"' if transform else ""
+    return f"<g{transform_attr}>{content}</g>"
