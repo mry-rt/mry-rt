@@ -34,3 +34,29 @@ RARITIES = {
     "epic": {"frame": "#B48CF2", "glow": "#2A1A45"},
     "rare": {"frame": "#6FC1DE", "glow": "#13283A"},
 }
+
+INVENTORY_CATEGORIES = [
+    ("Frontend", [
+        ("html5", "HTML5", "rare"),
+        ("css3", "CSS3", "rare"),
+        ("javascript", "JavaScript", "epic"),
+        ("react", "React", "legendary"),
+        ("vite", "Vite", "rare"),
+        ("tailwindcss", "Tailwind", "rare"),
+    ]),
+    ("Backend", [
+        ("python", "Python", "legendary"),
+        ("fastapi", "FastAPI", "epic"),
+        ("postgresql", "PostgreSQL", "epic"),
+    ]),
+    ("Testing", [
+        ("pytest", "Pytest", "rare"),
+        ("vitest", "Vitest", "rare"),
+    ]),
+    ("Herramientas", [
+        ("git", "Git", "epic"),
+        ("jira", "Jira", "rare"),
+        ("vercel", "Vercel", "rare"),
+        ("figma", "Figma", "rare"),
+    ]),
+]
