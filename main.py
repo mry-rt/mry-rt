@@ -4,7 +4,9 @@ from mascot.atoms.shapes import circle
 from mascot.config import BACKGROUND_COLOR, CANVAS_HEIGHT, CANVAS_WIDTH
 from mascot.molecules.body import jelly_body
 from mascot.molecules.ear import ears
+from mascot.molecules.paw import paws
 from mascot.templates.canvas import svg_document
+from mascot.molecules.tail import tails
 from mascot.writers.svg_writer import write_svg
 
 OUTPUT_PATH = Path("assets/mascot.svg")
@@ -18,7 +20,8 @@ def build_mascot() -> str:
         radius=190,
         fill=BACKGROUND_COLOR,
     )
-    return svg_document(background + ears() + jelly_body())
+    return svg_document(background + tails() + ears() + jelly_body() + paws())
+
 
 def main() -> None:
     """Generate the mascot and save it to disk."""
