@@ -43,3 +43,37 @@ def group(content: str, transform: str = "") -> str:
     """Return an SVG group that wraps other elements."""
     transform_attr = f' transform="{transform}"' if transform else ""
     return f"<g{transform_attr}>{content}</g>"
+
+
+def rect(
+    x: float,
+    y: float,
+    width: float,
+    height: float,
+    radius: float,
+    fill: str,
+    stroke: str = "none",
+    stroke_width: float = 0,
+    stroke_opacity: float = 1,
+) -> str:
+    """Return an SVG rectangle with rounded corners."""
+    return (
+        f'<rect x="{x}" y="{y}" width="{width}" height="{height}" rx="{radius}" '
+        f'fill="{fill}" stroke="{stroke}" stroke-width="{stroke_width}" '
+        f'stroke-opacity="{stroke_opacity}"/>'
+    )
+
+
+def linear_gradient(gradient_id: str, top_color: str, bottom_color: str) -> str:
+    """Return a vertical linear gradient definition."""
+    return (
+        f'<linearGradient id="{gradient_id}" x1="0" y1="0" x2="0" y2="1">'
+        f'<stop offset="0" stop-color="{top_color}"/>'
+        f'<stop offset="1" stop-color="{bottom_color}"/>'
+        "</linearGradient>"
+    )
+
+
+def defs(content: str) -> str:
+    """Return an SVG defs block for reusable definitions like gradients."""
+    return f"<defs>{content}</defs>"
