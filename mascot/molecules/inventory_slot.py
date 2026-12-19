@@ -3,7 +3,7 @@ import math
 from mascot.atoms.icon import brand_color, brand_icon
 from mascot.atoms.shapes import linear_gradient, path, polygon, rect
 from mascot.atoms.text import text
-from mascot.config import INVENTORY_LABEL_COLOR, INVENTORY_TITLE_COLOR, RARITIES, SLOT_BOTTOM_COLOR
+from mascot.config import INVENTORY_LABEL_COLOR, PANEL_ACCENT, RARITIES, SLOT_BOTTOM_COLOR
 
 SLOT_SIZE = 70
 ICON_SIZE = 32
@@ -24,7 +24,7 @@ def star(cx: float, cy: float, outer: float = 7, inner: float = 3) -> str:
         radius = outer if i % 2 == 0 else inner
         angle = -math.pi / 2 + i * math.pi / 5
         points.append(f"{cx + radius * math.cos(angle):.1f},{cy + radius * math.sin(angle):.1f}")
-    return polygon(points=" ".join(points), fill=INVENTORY_TITLE_COLOR)
+    return polygon(points=" ".join(points), fill=PANEL_ACCENT)
 
 
 def inventory_slot(x: float, y: float, slug: str, label: str, rarity: str) -> str:

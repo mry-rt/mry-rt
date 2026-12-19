@@ -1,8 +1,8 @@
 from pathlib import Path
 
 from mascot.atoms.shapes import circle
-from mascot.config import BACKGROUND_COLOR, CANVAS_HEIGHT, CANVAS_WIDTH
-from mascot.organisms.inventory import INVENTORY_WIDTH, inventory, inventory_height
+from mascot.config import BACKGROUND_COLOR, CANVAS_HEIGHT, CANVAS_WIDTH, PANEL_WIDTH
+from mascot.organisms.inventory import inventory, inventory_height
 from mascot.organisms.mascot import mascot
 from mascot.templates.canvas import svg_document
 from mascot.writers.svg_writer import write_svg
@@ -24,7 +24,7 @@ def build_scene() -> str:
 
 def build_stack() -> str:
     """Build the technology inventory panel."""
-    return svg_document(inventory(), width=INVENTORY_WIDTH, height=inventory_height())
+    return svg_document(inventory(), width=PANEL_WIDTH, height=inventory_height())
 
 
 def main() -> None:
