@@ -2,8 +2,11 @@ from pathlib import Path
 
 from mascot.atoms.shapes import circle
 from mascot.config import BACKGROUND_COLOR, CANVAS_HEIGHT, CANVAS_WIDTH
+from mascot.molecules.blush import blushes
 from mascot.molecules.body import jelly_body
 from mascot.molecules.ear import ears
+from mascot.molecules.eye import eyes
+from mascot.molecules.mouth import mouth
 from mascot.molecules.paw import paws
 from mascot.templates.canvas import svg_document
 from mascot.molecules.tail import tails
@@ -20,7 +23,10 @@ def build_mascot() -> str:
         radius=190,
         fill=BACKGROUND_COLOR,
     )
-    return svg_document(background + tails() + ears() + jelly_body() + paws())
+    return svg_document(
+        background + tails() + ears() + jelly_body() + paws()
+        + eyes() + blushes() + mouth()
+    )
 
 
 def main() -> None:
