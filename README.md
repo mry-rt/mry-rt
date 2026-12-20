@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="assets/mascot.svg" alt="Mascota animada de Marisa" width="680" />
+  <img src="assets/header.svg" alt="Marisa Ruiz, Full Stack Developer, con su mascota animada" width="680" />
 </p>
-
-# ¡Hola! Soy Marisa Ruiz 👋
 
 ### Sobre mí (About Me)
 

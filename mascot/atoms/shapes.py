@@ -55,13 +55,15 @@ def rect(
     stroke: str = "none",
     stroke_width: float = 0,
     stroke_opacity: float = 1,
+    children: str = "",
 ) -> str:
-    """Return an SVG rectangle with rounded corners."""
-    return (
+    """Return an SVG rectangle with rounded corners, optionally with child animations."""
+    opening = (
         f'<rect x="{x}" y="{y}" width="{width}" height="{height}" rx="{radius}" '
         f'fill="{fill}" stroke="{stroke}" stroke-width="{stroke_width}" '
-        f'stroke-opacity="{stroke_opacity}"/>'
+        f'stroke-opacity="{stroke_opacity}"'
     )
+    return f"{opening}>{children}</rect>" if children else f"{opening}/>"
 
 
 def linear_gradient(gradient_id: str, top_color: str, bottom_color: str) -> str:
@@ -77,3 +79,8 @@ def linear_gradient(gradient_id: str, top_color: str, bottom_color: str) -> str:
 def defs(content: str) -> str:
     """Return an SVG defs block for reusable definitions like gradients."""
     return f"<defs>{content}</defs>"
+
+
+def clip_path(clip_id: str, content: str) -> str:
+    """Return a clipPath: only what falls inside its content stays visible."""
+    return f'<clipPath id="{clip_id}">{content}</clipPath>'

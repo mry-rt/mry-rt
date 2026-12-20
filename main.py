@@ -1,25 +1,18 @@
 from pathlib import Path
 
-from mascot.atoms.shapes import circle
-from mascot.config import BACKGROUND_COLOR, CANVAS_HEIGHT, CANVAS_WIDTH, PANEL_WIDTH
+from mascot.config import HEADER_HEIGHT, PANEL_WIDTH
+from mascot.organisms.header import header
 from mascot.organisms.inventory import inventory, inventory_height
-from mascot.organisms.mascot import mascot
 from mascot.templates.canvas import svg_document
 from mascot.writers.svg_writer import write_svg
 
-MASCOT_OUTPUT_PATH = Path("assets/mascot.svg")
+HEADER_OUTPUT_PATH = Path("assets/header.svg")
 STACK_OUTPUT_PATH = Path("assets/stack.svg")
 
 
-def build_scene() -> str:
-    """Build the full scene: background plus mascot."""
-    background = circle(
-        cx=CANVAS_WIDTH / 2,
-        cy=CANVAS_HEIGHT / 2,
-        radius=190,
-        fill=BACKGROUND_COLOR,
-    )
-    return svg_document(background + mascot())
+def build_header() -> str:
+    """Build the animated profile header."""
+    return svg_document(header(), width=PANEL_WIDTH, height=HEADER_HEIGHT)
 
 
 def build_stack() -> str:
@@ -29,9 +22,9 @@ def build_stack() -> str:
 
 def main() -> None:
     """Generate every SVG of the profile and save them to disk."""
-    write_svg(build_scene(), MASCOT_OUTPUT_PATH)
+    write_svg(build_header(), HEADER_OUTPUT_PATH)
     write_svg(build_stack(), STACK_OUTPUT_PATH)
-    print(f"Saved {MASCOT_OUTPUT_PATH} and {STACK_OUTPUT_PATH}")
+    print(f"Saved {HEADER_OUTPUT_PATH} and {STACK_OUTPUT_PATH}")
 
 
 if __name__ == "__main__":
