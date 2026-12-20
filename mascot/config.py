@@ -80,3 +80,13 @@ BUBBLE_OUTLINE_COLOR = "#2A1430"
 BUBBLE_TEXT_COLOR = "#3C1A5B"
 BUBBLE_LINES = ["¡Hola! Soy Marisa,", "desarrolladora", "full stack"]
 TYPING_DURATION = 7
+
+SHEET_LABEL_COLOR = "#CECBF6"
+SHEET_VALUE_COLOR = "#FFFFFF"
+SHEET_DIVIDER_COLOR = "#2E2560"
+CHARACTER_SHEET = [
+    ("Clase", "Desarrolladora Full Stack"),
+    ("Origen", "Comercio → Programación"),
+    ("Nivel", "Bootcamp completado (600 h)"),
+    ("Misión actual", "Prácticas en desarrollo web"),
+]

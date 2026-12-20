@@ -2,7 +2,9 @@
   <img src="assets/header.svg" alt="Marisa Ruiz, Full Stack Developer, con su mascota animada" width="680" />
 </p>
 
-### Sobre mí (About Me)
+<p align="center">
+  <img src="assets/character-sheet.svg" alt="Ficha de personaje de Marisa" width="680" />
+</p>
 
 Recientemente he finalizado mi formación como Desarrolladora Full Stack, iniciando una nueva etapa profesional orientada al desarrollo web, en la que sigo aprendiendo cada día.
 
