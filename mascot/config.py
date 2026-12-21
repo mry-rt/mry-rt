@@ -84,9 +84,16 @@ TYPING_DURATION = 7
 SHEET_LABEL_COLOR = "#CECBF6"
 SHEET_VALUE_COLOR = "#FFFFFF"
 SHEET_DIVIDER_COLOR = "#2E2560"
+STORY_TEXT_COLOR = "#EEEDFE"
 CHARACTER_SHEET = [
-    ("Clase", "Desarrolladora Full Stack"),
-    ("Origen", "Comercio → Programación"),
-    ("Nivel", "Bootcamp completado (600 h)"),
-    ("Misión actual", "Prácticas en desarrollo web"),
+    ("Misión actual", "Buscando prácticas en desarrollo web"),
+    ("Misión secundaria", "Rol, anime y videojuegos"),
+]
+CHARACTER_STORY = [
+    "Recientemente he finalizado mi formación como Desarrolladora Full Stack, iniciando una nueva etapa "
+    "profesional orientada al desarrollo web, en la que sigo aprendiendo cada día.",
+    "Me considero una persona curiosa, responsable y con capacidad de reflexión. Me gusta comprender cómo "
+    "funcionan las cosas, buscar soluciones y seguir desarrollando mis habilidades a través de nuevos retos "
+    "y proyectos.",
+    "Afronto esta etapa con ilusión y con el objetivo de crecer profesionalmente y seguir evolucionando día a día.",
 ]

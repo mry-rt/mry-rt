@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/character-sheet.svg" alt="Ficha de personaje de Marisa" width="680" />
+  <img src="assets/character-sheet.svg" alt="Ficha de personaje. Misión actual: buscando prácticas en desarrollo web. Misión secundaria: rol, anime y videojuegos. Historia: Recientemente he finalizado mi formación como Desarrolladora Full Stack, iniciando una nueva etapa profesional orientada al desarrollo web, en la que sigo aprendiendo cada día. Me considero una persona curiosa, responsable y con capacidad de reflexión. Me gusta comprender cómo funcionan las cosas, buscar soluciones y seguir desarrollando mis habilidades a través de nuevos retos y proyectos. Afronto esta etapa con ilusión y con el objetivo de crecer profesionalmente y seguir evolucionando día a día." width="680" />
 </p>
 
 Recientemente he finalizado mi formación como Desarrolladora Full Stack, iniciando una nueva etapa profesional orientada al desarrollo web, en la que sigo aprendiendo cada día.
