@@ -22,10 +22,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/marysa-rt">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:marysa.rt85@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
+  <a href="https://github.com/mry-rt"><img src="assets/contact.svg" alt="Contacto" width="680" /></a>
+  <a href="https://www.linkedin.com/in/marysa-rt"><img src="assets/contact/linkedin.svg" alt="LinkedIn: marysa-rt" width="334" /></a>
+  <a href="mailto:marysa.rt85@gmail.com"><img src="assets/contact/gmail.svg" alt="Correo: marysa.rt85@gmail.com" width="334" /></a>
 </p>

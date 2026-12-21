@@ -7,7 +7,7 @@ CORNER_INSET = 18
 CORNER_LENGTH = 12
 TITLE_X = 36
 TITLE_Y = 38
-TITLE_CHAR_WIDTH = 11
+TITLE_CHAR_WIDTH = 13
 
 
 def corner_marks(height: float) -> str:

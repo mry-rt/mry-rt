@@ -109,3 +109,10 @@ QUESTS = [
     ("salomon", "Salomón", "Enriquecedor de contenidos con IA", "Python · Gemini · Pytest"),
     ("nido-estudiantil", "Nido Estudiantil Granada", "Web de alquiler para estudiantes", "React · Figma"),
 ]
+
+CONTACT_LABEL_COLOR = "#FFFFFF"
+CONTACT_DETAIL_COLOR = "#CECBF6"
+CONTACTS = [
+    ("linkedin", "LinkedIn", "marysa-rt"),
+    ("gmail", "Correo", "marysa.rt85@gmail.com"),
+]
