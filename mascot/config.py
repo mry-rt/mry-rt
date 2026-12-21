@@ -29,6 +29,39 @@ PANEL_BACKGROUND = "#1B1035"
 PANEL_BORDER = "#3C3489"
 PANEL_ACCENT = "#F2B84B"
 
+HEADER_HEIGHT = 330
+PROFILE_NAME = "MARISA RUIZ"
+PROFILE_ROLE = "FULL STACK DEVELOPER"
+NAME_COLOR = "#FFFFFF"
+ROLE_COLOR = "#9FE1CB"
+MOON_OUTER_COLOR = "#2A1A55"
+MOON_INNER_COLOR = "#33206A"
+STAR_COLOR = "#FAC775"
+PETAL_COLOR = "#F4C0D1"
+
+BUBBLE_FILL = "#FFFFFF"
+BUBBLE_OUTLINE_COLOR = "#2A1430"
+BUBBLE_TEXT_COLOR = "#3C1A5B"
+BUBBLE_LINES = ["¡Hola! Soy Marisa,", "desarrolladora", "full stack"]
+TYPING_DURATION = 7
+
+SHEET_LABEL_COLOR = "#CECBF6"
+SHEET_VALUE_COLOR = "#FFFFFF"
+SHEET_DIVIDER_COLOR = "#2E2560"
+STORY_TEXT_COLOR = "#EEEDFE"
+CHARACTER_SHEET = [
+    ("Misión actual", "Buscando prácticas en desarrollo web"),
+    ("Misión secundaria", "Rol, anime y videojuegos"),
+]
+CHARACTER_STORY = [
+    "Recientemente he finalizado mi formación como Desarrolladora Full Stack, iniciando una nueva etapa "
+    "profesional orientada al desarrollo web, en la que sigo aprendiendo cada día.",
+    "Me considero una persona curiosa, responsable y con capacidad de reflexión. Me gusta comprender cómo "
+    "funcionan las cosas, buscar soluciones y seguir desarrollando mis habilidades a través de nuevos retos "
+    "y proyectos.",
+    "Afronto esta etapa con ilusión y con el objetivo de crecer profesionalmente y seguir evolucionando día a día.",
+]
+
 INVENTORY_CATEGORY_COLOR = "#CECBF6"
 INVENTORY_LABEL_COLOR = "#EEEDFE"
 SLOT_BOTTOM_COLOR = "#120A24"
@@ -65,39 +98,6 @@ INVENTORY_CATEGORIES = [
     ]),
 ]
 
-HEADER_HEIGHT = 330
-PROFILE_NAME = "MARISA RUIZ"
-PROFILE_ROLE = "FULL STACK DEVELOPER"
-NAME_COLOR = "#FFFFFF"
-ROLE_COLOR = "#9FE1CB"
-MOON_OUTER_COLOR = "#2A1A55"
-MOON_INNER_COLOR = "#33206A"
-STAR_COLOR = "#FAC775"
-PETAL_COLOR = "#F4C0D1"
-
-BUBBLE_FILL = "#FFFFFF"
-BUBBLE_OUTLINE_COLOR = "#2A1430"
-BUBBLE_TEXT_COLOR = "#3C1A5B"
-BUBBLE_LINES = ["¡Hola! Soy Marisa,", "desarrolladora", "full stack"]
-TYPING_DURATION = 7
-
-SHEET_LABEL_COLOR = "#CECBF6"
-SHEET_VALUE_COLOR = "#FFFFFF"
-SHEET_DIVIDER_COLOR = "#2E2560"
-STORY_TEXT_COLOR = "#EEEDFE"
-CHARACTER_SHEET = [
-    ("Misión actual", "Buscando prácticas en desarrollo web"),
-    ("Misión secundaria", "Rol, anime y videojuegos"),
-]
-CHARACTER_STORY = [
-    "Recientemente he finalizado mi formación como Desarrolladora Full Stack, iniciando una nueva etapa "
-    "profesional orientada al desarrollo web, en la que sigo aprendiendo cada día.",
-    "Me considero una persona curiosa, responsable y con capacidad de reflexión. Me gusta comprender cómo "
-    "funcionan las cosas, buscar soluciones y seguir desarrollando mis habilidades a través de nuevos retos "
-    "y proyectos.",
-    "Afronto esta etapa con ilusión y con el objetivo de crecer profesionalmente y seguir evolucionando día a día.",
-]
-
 QUEST_CARD_COLOR = "#241645"
 QUEST_BORDER_COLOR = "#6FC1DE"
 QUEST_CHECK_COLOR = "#5DCAA5"
@@ -105,7 +105,7 @@ QUEST_TITLE_COLOR = "#FFFFFF"
 QUEST_TEXT_COLOR = "#CECBF6"
 QUEST_STACK_COLOR = "#9FE1CB"
 QUESTS = [
-    ("Pluxee Employee Benefits", "Plataforma de RR. HH. con cliente real", "React · FastAPI · PostgreSQL"),
-    ("Salomón", "Enriquecedor de contenidos con IA", "Python · Gemini · Pytest"),
-    ("Nido Estudiantil Granada", "Web de alquiler para estudiantes", "React · Figma"),
+    ("pluxee", "Pluxee Employee Benefits", "Plataforma de RR. HH. con cliente real", "React · FastAPI · PostgreSQL"),
+    ("salomon", "Salomón", "Enriquecedor de contenidos con IA", "Python · Gemini · Pytest"),
+    ("nido-estudiantil", "Nido Estudiantil Granada", "Web de alquiler para estudiantes", "React · Figma"),
 ]
