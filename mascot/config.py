@@ -97,3 +97,15 @@ CHARACTER_STORY = [
     "y proyectos.",
     "Afronto esta etapa con ilusión y con el objetivo de crecer profesionalmente y seguir evolucionando día a día.",
 ]
+
+QUEST_CARD_COLOR = "#241645"
+QUEST_BORDER_COLOR = "#6FC1DE"
+QUEST_CHECK_COLOR = "#5DCAA5"
+QUEST_TITLE_COLOR = "#FFFFFF"
+QUEST_TEXT_COLOR = "#CECBF6"
+QUEST_STACK_COLOR = "#9FE1CB"
+QUESTS = [
+    ("Pluxee Employee Benefits", "Plataforma de RR. HH. con cliente real", "React · FastAPI · PostgreSQL"),
+    ("Salomón", "Enriquecedor de contenidos con IA", "Python · Gemini · Pytest"),
+    ("Nido Estudiantil Granada", "Web de alquiler para estudiantes", "React · Figma"),
+]

@@ -6,35 +6,21 @@
   <img src="assets/character-sheet.svg" alt="Ficha de personaje. Misión actual: buscando prácticas en desarrollo web. Misión secundaria: rol, anime y videojuegos. Historia: Recientemente he finalizado mi formación como Desarrolladora Full Stack, iniciando una nueva etapa profesional orientada al desarrollo web, en la que sigo aprendiendo cada día. Me considero una persona curiosa, responsable y con capacidad de reflexión. Me gusta comprender cómo funcionan las cosas, buscar soluciones y seguir desarrollando mis habilidades a través de nuevos retos y proyectos. Afronto esta etapa con ilusión y con el objetivo de crecer profesionalmente y seguir evolucionando día a día." width="680" />
 </p>
 
-Recientemente he finalizado mi formación como Desarrolladora Full Stack, iniciando una nueva etapa profesional orientada al desarrollo web, en la que sigo aprendiendo cada día.
-
-Me considero una persona curiosa, responsable y con capacidad de reflexión. Me gusta comprender cómo funcionan las cosas, buscar soluciones y seguir desarrollando mis habilidades a través de nuevos retos y proyectos.
-
-Afronto esta etapa con ilusión y con el objetivo de crecer profesionalmente y seguir evolucionando día a día.
-
----
-
-### Tecnologías actuales (Current Stack)
-
 <p align="center">
-  <img src="assets/stack.svg" alt="Inventario de tecnologías de Marisa" width="680" />
+  <img src="assets/stack.svg" alt="Inventario de tecnologías: HTML5, CSS3, JavaScript, React, Vite, Tailwind, Python, FastAPI, PostgreSQL, Pytest, Vitest, Git, Jira, Vercel y Figma" width="680" />
 </p>
 
----
+<p align="center">
+  <img src="assets/quest-log.svg" alt="Registro de misiones con los proyectos de Marisa: Pluxee Employee Benefits, Salomón y Nido Estudiantil Granada" width="680" />
+</p>
 
-### Proyectos destacados (Featured Projects)
-
-| Proyecto | Descripción | Tecnologías |
-| :-- | :-- | :-- |
-| **[Pluxee Employee Benefits](https://github.com/simonlopez25/pluxee-employee-benefits)** · [Demo](https://pluxee-employee-benefits.vercel.app/) | Plataforma de gestión de beneficios para RR. HH., desarrollada en equipo con un cliente real | React · FastAPI · PostgreSQL |
-| **[Salomón](https://github.com/cristinarodriguezl-dev/proyecto_salomon)** | Aplicación de consola que enriquece artículos de Wikipedia con IA, los resume y los traduce | Python · Google Gemini · Pytest |
-| **[Nido Estudiantil Granada](https://github.com/webcartaonline/inmobiliaria)** · [Demo](https://inmobiliaria-kappa-lake.vercel.app/) | Web de alquiler de pisos compartidos para estudiantes | React · React Router · Figma |
-
----
-
-### Contacto (Get in touch)
-
-¡Me encantaría conectar contigo! Puedes encontrarme o escribirme en:
+<p align="center">
+  <b>Pluxee</b> · <a href="https://github.com/mry-rt/pluxee-employee-benefits">Repositorio</a> · <a href="https://pluxee-employee-benefits.vercel.app/">Demo</a>
+  &nbsp;|&nbsp;
+  <b>Salomón</b> · <a href="https://github.com/mry-rt/proyecto_salomon">Repositorio</a>
+  &nbsp;|&nbsp;
+  <b>Nido Estudiantil</b> · <a href="https://github.com/mry-rt/inmobiliaria">Repositorio</a> · <a href="https://inmobiliaria-kappa-lake.vercel.app/">Demo</a>
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/marysa-rt">
